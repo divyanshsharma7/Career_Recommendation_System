@@ -1,0 +1,144 @@
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Body Background and General Layout */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(120deg, #1f1c2c, #928dab, #4b6cb7, #182848);
+    background-size: 400% 400%;
+    animation: bgShift 12s ease-in-out infinite;
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* Navbar / Header */
+.mynav {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    color: #00eaff;
+    text-align: center;
+    padding: 30px 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    animation: fadeDown 1s ease-in-out;
+}
+
+.mynav h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #00eaff;
+}
+
+.mynav h3 {
+    font-size: 1.4rem;
+    color: #ccc;
+}
+
+/* Form Container */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 40px;
+    margin-top: 40px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    animation: fadeUp 1.2s ease-in-out;
+    transition: all 0.4s ease;
+}
+
+.container:hover {
+    transform: scale(1.01);
+    box-shadow: 0 8px 40px rgba(0, 234, 255, 0.5);
+}
+
+/* Form Title */
+.container h2 {
+    text-align: center;
+    color: #00eaff;
+    margin-bottom: 30px;
+    font-weight: 600;
+    text-shadow: 0 0 10px rgba(0, 234, 255, 0.5);
+}
+
+/* Labels */
+.form-group label {
+    font-weight: 600;
+    color: #ffffffcc;
+}
+
+/* Inputs & Selects */
+.form-control {
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 15px #00eaff;
+    transform: scale(1.02);
+}
+
+/* Buttons */
+.btn-primary {
+    display: block;
+    margin: 40px auto 0;
+    background: linear-gradient(90deg, #00eaff, #0077ff);
+    border: none;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(0, 234, 255, 0.4);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #0077ff, #00eaff);
+    transform: scale(1.07);
+    box-shadow: 0 5px 25px rgba(0, 234, 255, 0.6);
+}
+
+/* Placeholder Styling */
+.form-control::placeholder {
+    color: #ddd;
+    opacity: 0.8;
+}
+
+/* Animations */
+@keyframes bgShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+        width: 95%;
+    }
+
+    .mynav h1 {
+        font-size: 2rem;
+    }
+
+    .mynav h3 {
+        font-size: 1.1rem;
+    }
+}
